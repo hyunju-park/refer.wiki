@@ -1,3 +1,6 @@
 Welcome to the refer wiki!
 
--> Reference library code
+
+Android
+Windows CE/Mobile
+Windows 10
