@@ -1,5 +1,5 @@
 ---
-categories: Windows CE/Mobile library
+Windows CE/Mobile library
 ---
 
 
