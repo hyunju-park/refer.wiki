@@ -2,6 +2,5 @@
 Windows CE/Mobile library
 ---
 
-library folder: refer/WinCE_WM
-
-Show and hide SIP
+<h3> library folder: refer/WinCE_WM </h3>
+<li>Show and hide SIP</li>
