@@ -1,0 +1,1 @@
+Show/Hide SIP on Windows CE/Mobile
